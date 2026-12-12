@@ -1,0 +1,17 @@
+[
+  {"id":1,"tytul":"Praktyki Frontend Developer","firma":"SoftCorp","miasto":"Wrocław","typ":"praktyka","platne":true,"wynagrodzenie":3500,"termin":"2027-02-28","opis":"Tworzenie interfejsów w React i TypeScript."},
+  {"id":2,"tytul":"Staż Backend Java","firma":"DataBridge","miasto":"Kraków","typ":"staż","platne":true,"wynagrodzenie":4200,"termin":"2027-03-15","opis":"Rozwój usług REST w Spring Boot."},
+  {"id":3,"tytul":"Praktyki UX/UI Designer","firma":"PixelHouse","miasto":"Warszawa","typ":"praktyka","platne":false,"wynagrodzenie":0,"termin":"2027-01-31","opis":"Projektowanie makiet w Figmie i testy z użytkownikami."},
+  {"id":4,"tytul":"Staż Tester Oprogramowania","firma":"QualitySoft","miasto":"Poznań","typ":"staż","platne":true,"wynagrodzenie":3800,"termin":"2027-02-15","opis":"Testy manualne i automatyczne aplikacji webowych."},
+  {"id":5,"tytul":"Praktyki Analityk Danych","firma":"NumberLab","miasto":"Gdańsk","typ":"praktyka","platne":true,"wynagrodzenie":3000,"termin":"2027-03-01","opis":"Analiza danych w Pythonie i tworzenie raportów."},
+  {"id":6,"tytul":"Staż DevOps","firma":"CloudNest","miasto":"Wrocław","typ":"staż","platne":true,"wynagrodzenie":4500,"termin":"2027-04-10","opis":"Praca z Dockerem, CI/CD i chmurą AWS."},
+  {"id":7,"tytul":"Praktyki Marketing Internetowy","firma":"BrandUp","miasto":"Łódź","typ":"praktyka","platne":false,"wynagrodzenie":0,"termin":"2027-02-20","opis":"Prowadzenie kampanii w mediach społecznościowych."},
+  {"id":8,"tytul":"Staż Mobile Developer","firma":"AppForge","miasto":"Katowice","typ":"staż","platne":true,"wynagrodzenie":4000,"termin":"2027-03-20","opis":"Tworzenie aplikacji mobilnych we Flutterze."},
+  {"id":9,"tytul":"Praktyki Administrator Systemów","firma":"NetSecure","miasto":"Lublin","typ":"praktyka","platne":true,"wynagrodzenie":2800,"termin":"2027-02-10","opis":"Administracja serwerami Linux i siecią firmową."},
+  {"id":10,"tytul":"Staż HR i Rekrutacja","firma":"PeopleFirst","miasto":"Warszawa","typ":"staż","platne":true,"wynagrodzenie":3600,"termin":"2027-03-05","opis":"Wsparcie procesów rekrutacyjnych i onboardingu."},
+  {"id":11,"tytul":"Praktyki Grafik Komputerowy","firma":"ArtMedia","miasto":"Kraków","typ":"praktyka","platne":false,"wynagrodzenie":0,"termin":"2027-01-25","opis":"Przygotowywanie grafik reklamowych i materiałów do druku."},
+  {"id":12,"tytul":"Staż Junior Python Developer","firma":"CodeWave","miasto":"Szczecin","typ":"staż","platne":true,"wynagrodzenie":4100,"termin":"2027-04-01","opis":"Rozwój aplikacji w Django i praca z bazami danych."},
+  {"id":13,"tytul":"Praktyki Cyberbezpieczeństwo","firma":"SecureIT","miasto":"Gdynia","typ":"praktyka","platne":true,"wynagrodzenie":3200,"termin":"2027-02-28","opis":"Analiza podatności i monitorowanie incydentów."},
+  {"id":14,"tytul":"Staż Księgowość","firma":"FinPro","miasto":"Bydgoszcz","typ":"staż","platne":true,"wynagrodzenie":3400,"termin":"2027-03-10","opis":"Wsparcie działu księgowego i obsługa dokumentów."},
+  {"id":15,"tytul":"Praktyki Project Manager","firma":"AgileWorks","miasto":"Rzeszów","typ":"praktyka","platne":false,"wynagrodzenie":0,"termin":"2027-02-05","opis":"Wsparcie zarządzania projektami IT w metodyce Scrum."}
+]
